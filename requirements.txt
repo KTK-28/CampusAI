@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn
+tensorflow-cpu
+nltk
+joblib
+h5py
+protobuf
+tensorboard
